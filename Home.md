@@ -6,3 +6,8 @@ Create a table
 |04/02/22| Car Washing | Finished|
 ---|---|---
 |02/05/22| Shopping groceries | Completed|
+
+
+
+
+![it is a homework](https://github.com/trapti-singh/portfolio1/blob/main/WIN_20210610_10_40_44_Pro.jpg)
